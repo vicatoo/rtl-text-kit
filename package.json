@@ -1,0 +1,30 @@
+{
+  "name": "@vicatoo/rtl-text-kit",
+  "version": "1.0.0",
+  "description": "Small helpers for right-to-left and mixed Arabic/English text: direction detection, bidi isolation, invisible-control cleanup, Arabic digits and search normalisation. Zero dependencies.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
+  "files": ["src", "README.md", "LICENSE"],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": ["rtl", "bidi", "arabic", "unicode", "isolate", "direction", "normalize", "search", "i18n"],
+  "license": "MIT",
+  "author": "Vicatoo, Inc.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vicatoo/rtl-text-kit.git"
+  },
+  "homepage": "https://github.com/vicatoo/rtl-text-kit#readme",
+  "bugs": "https://github.com/vicatoo/rtl-text-kit/issues"
+}
